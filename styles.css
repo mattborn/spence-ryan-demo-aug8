@@ -1,0 +1,95 @@
+:root {
+  --mask-primary: #6366f1;
+  --mask-primary-hover: #4f46e5;
+  --mask-primary-light: #e0e7ff;
+  --mask-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.mask-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 1.5rem 0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.mask-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.mask-logo {
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 24px;
+  color: var(--mask-primary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mask-title {
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.mask-tagline {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+/* Apply primary color to key elements */
+.bg-primary, 
+.bg-blue-500 {
+  background-color: var(--mask-primary) !important;
+}
+
+.text-primary,
+.text-blue-500,
+.text-blue-600 {
+  color: var(--mask-primary) !important;
+}
+
+/* Tab styles with brand color */
+[role="tab"][data-state="active"] {
+  background: var(--mask-primary) !important;
+  color: white !important;
+}
+
+[role="tab"]:hover {
+  background: var(--mask-primary-light) !important;
+}
+
+/* Card hover effects */
+.rounded-lg.border:hover {
+  border-color: var(--mask-primary);
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+/* Progress bars with brand color */
+[role="progressbar"] > div {
+  background: var(--mask-primary) !important;
+}
+
+/* Badge styles */
+.inline-flex.rounded-full {
+  transition: all 0.2s ease;
+}
+
+.inline-flex.rounded-full:hover {
+  transform: scale(1.05);
+}
+
+/* Smooth animations */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
